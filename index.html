@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스크린 사이즈 체크</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🖥️ 스크린 사이즈 체크</h1>
+            <p class="subtitle">기기의 실제 화면 크기를 확인하세요</p>
+        </header>
+        
+        <div class="content">
+            <div class="unit-selector">
+                <label for="unit">단위 선택:</label>
+                <select id="unit" class="dropdown">
+                    <option value="px">픽셀 (px)</option>
+                    <option value="cm">센티미터 (cm)</option>
+                    <option value="inch">인치 (inch)</option>
+                    <option value="mm">밀리미터 (mm)</option>
+                </select>
+            </div>
+
+            <div class="size-display">
+                <div class="size-card">
+                    <div class="size-label">가로 (Width)</div>
+                    <div class="size-value" id="width-value">-</div>
+                </div>
+                <div class="size-card">
+                    <div class="size-label">세로 (Height)</div>
+                    <div class="size-value" id="height-value">-</div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-card">
+                    <h3>기기 정보</h3>
+                    <div class="info-item">
+                        <span class="info-label">해상도:</span>
+                        <span class="info-value" id="resolution">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">색상 깊이:</span>
+                        <span class="info-value" id="color-depth">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">DPI 설정:</span>
+                        <span class="info-value" id="dpi-display">96 DPI (기본값)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
